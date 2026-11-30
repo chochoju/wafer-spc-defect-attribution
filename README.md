@@ -5,7 +5,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Domain: Photovoltaic Manufacturing](https://img.shields.io/badge/Domain-PV%20Wafer%20SPC-orange.svg)](#governing-metrology-standards)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24542097.svg)](https://doi.org/10.5281/zenodo.24542097)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24685105.svg)](https://doi.org/10.5281/zenodo.24685105)
 
 ---
 
