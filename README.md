@@ -130,7 +130,7 @@ If you reference this benchmark dataset or two-stage SPC pipeline in academic or
   year         = {2026},
   howpublished = {Zenodo},
   note         = {Technical report},
-  doi          = {10.5281/zenodo.24542097},
-  url          = {https://doi.org/10.5281/zenodo.24542097}
+  doi          = {10.5281/zenodo.24685105},
+  url          = {https://doi.org/10.5281/zenodo.24685105}
 }
 ```
